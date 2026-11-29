@@ -32,6 +32,8 @@ Entstanden ist das beim Bau von [WohnData](https://wohn-data.de), einem Wohnlage
 | `listen/supermarkt_marken.csv` | Supermärkte nach `brand` |
 | `listen/landuse_verklebt.csv`, `.geojson` | große `landuse=farmland/meadow/grass` und `natural=grassland`, die mit Straßen, Gewässern oder Verwaltungsgrenzen verklebt sind, mit Kreis und Gemeinde. Das GeoJSON lässt sich direkt in JOSM öffnen |
 
+Was in OSM an Apotheken, Ärzten, Kitas und Krankenhäusern schon eingetragen ist, zeigt [Wambachers OSM-Karte](https://mp.wambachers-osm.website/) mit eigenen Layern und täglich aktuellen Daten. Zusammen mit den Listen hier sieht man schnell, wo sich das Nacharbeiten lohnt.
+
 **Bitte nichts aus den amtlichen Daten oder dem Fahrplan in OSM kopieren.** Die Listen sind Hinweise, wo sich ein Blick vor Ort oder auf Luftbilder lohnt. Positionen im Fahrplan und Adressen im Krankenhausverzeichnis können ungenau sein, und manche Haltestelle dient nur dem Schulbus oder dem Rufbus.
 
 Wer eine Liste abgearbeitet hat oder einen Fehler darin findet, kann gern ein Issue anlegen. Die Listen werden nach einem neuen OSM-Stand gelegentlich neu gerechnet.
