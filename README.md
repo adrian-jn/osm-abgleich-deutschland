@@ -19,7 +19,7 @@ Entstanden ist das beim Bau von [WohnData](https://wohn-data.de), einem Wohnlage
 
 | Datei | Inhalt |
 |---|---|
-| `listen/haltestellen_ohne_osm.csv` | Haltestellen aus dem Fahrplan ohne Haltestellen-Objekt in OSM in 100 m, mit Entfernung zum nächsten Objekt und Verkehrsart |
+| `listen/haltestellen_ohne_osm.csv` | Haltestellen aus dem Fahrplan ohne Haltestellen-Objekt in OSM in 100 m, mit Entfernung zum nächsten Objekt, Verkehrsart und der Zahl der Fahrten von Montag bis Freitag (`fahrten_mo_fr`) |
 | `listen/haltestellen_kreise.csv` | Anteil je Kreis |
 | `listen/adressluecken_zellen.csv` | bewohnte 100-m-Zellen ohne Hausnummer in der 3x3-Nachbarschaft, mit Zahl der Gebäude in der Zelle |
 | `listen/adressluecken_kreise.csv`, `adressluecken_laender.csv` | Anteile je Kreis und Land |
@@ -33,6 +33,10 @@ Entstanden ist das beim Bau von [WohnData](https://wohn-data.de), einem Wohnlage
 | `listen/landuse_verklebt.csv`, `.geojson` | große `landuse=farmland/meadow/grass` und `natural=grassland`, die mit Straßen, Gewässern oder Verwaltungsgrenzen verklebt sind, mit Kreis und Gemeinde. Das GeoJSON lässt sich direkt in JOSM öffnen |
 
 Was in OSM an Apotheken, Ärzten, Kitas und Krankenhäusern schon eingetragen ist, zeigt [Wambachers OSM-Karte](https://mp.wambachers-osm.website/) mit eigenen Layern und täglich aktuellen Daten. Zusammen mit den Listen hier sieht man schnell, wo sich das Nacharbeiten lohnt.
+
+Für Haltestellen findet [Osmose](https://osmose.openstreetmap.fr/de/issues/open?item=8300&source=33074&class=50) auf Mapillary-Bildern Bushaltestellen, die in OSM fehlen.
+
+In der Haltestellenliste lohnt es sich, nach `fahrten_mo_fr` zu sortieren und oben anzufangen. Wo viele Fahrten halten, steht fast sicher eine Haltestelle. Bei Punkten mit wenigen oder gar keinen Fahrten lohnt ein genauerer Blick, darunter sind zum Beispiel Ersatzhaltestellen für Baustellen, die nur zeitweise bedient werden.
 
 **Bitte nichts aus den amtlichen Daten oder dem Fahrplan in OSM kopieren.** Die Listen sind Hinweise, wo sich ein Blick vor Ort oder auf Luftbilder lohnt. Positionen im Fahrplan und Adressen im Krankenhausverzeichnis können ungenau sein, und manche Haltestelle dient nur dem Schulbus oder dem Rufbus.
 
@@ -50,7 +54,7 @@ export ZENSUS_POP=Zensus2022_Bevoelkerungszahl_100m-Gitter.csv
 export DELFI_GTFS=20261123_fahrplaene_gesamtdeutschland_gtfs.zip
 export OSM_LANDUSE=extrakte/landuse.osm.pbf OSM_LINES=extrakte/lines.osm.pbf OSM_BOUNDARIES=extrakte/boundaries.osm.pbf
 cd skripte
-python 10_abdeckung_kreise.py && python 20_adressen.py && python 30_haltestellen.py
+python 10_abdeckung_kreise.py && python 20_adressen.py && python 30_haltestellen.py && python 31_haltestellen_fahrten.py
 python 40_krankenhaeuser.py && python 50_kita_paare.py && python 60_karten.py
 python 70_landuse_verklebt.py
 ```
@@ -71,6 +75,7 @@ Quellen der Eingangsdaten:
 - Jedes OSM-Objekt zählt einmal, als Knoten oder als Mittelpunkt von Weg oder Fläche.
 - Der Kreis-Index ist (OSM / amtlich im Kreis) geteilt durch (OSM / amtlich bundesweit). 1 ist der Bundesschnitt, 0,5 die Hälfte. Arztpraxen werden zweimal verglichen, mit Hausärzten und mit allen Ärzten, weil es keine amtliche Zahl der Praxen gibt.
 - Haltestellen: Steige mit derselben Haltestellen-ID (DHID, erste drei Teile) sind eine Haltestelle. Gezählt sind nur Steige, die im Fahrplan angefahren werden.
+- Fahrten je Haltestelle: alle Fahrten, die von Montag, 7., bis Freitag, 11. Dezember 2026 an einem ihrer Steige halten, mit dem Kalender des Fahrplans. Eine Fahrt über zwei Steige derselben Haltestelle zählt einmal. Das Wochenende fehlt, weil am 13. Dezember der Fahrplan wechselt und die Daten vieler Verkehrsunternehmen vorher enden.
 - Krankenhäuser: Zuordnung im Umkreis von 250 m, ein Objekt mit `emergency=yes` hat Vorrang.
 - Hausnummern: Zellen des Zensus-Gitters, Nachbarschaft 3x3.
 - Verklebte Landnutzung: Ein Knoten gilt als verklebt, wenn er auch zu einem `highway`, einem `waterway` oder einem Weg einer Verwaltungsgrenze gehört. Gemeinsame Knoten mit anderen Landnutzungsflächen zählen nicht. Gelistet sind Flächen mit mindestens 25 verklebten Knoten und mindestens 50 ha oder mindestens 30 Mitgliedern.
