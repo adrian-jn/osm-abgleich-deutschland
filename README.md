@@ -2,7 +2,7 @@
 
 Wo OpenStreetMap in Deutschland neben offenen amtlichen Daten noch Lücken hat, Kreis für Kreis. Hausnummern, Haltestellen, Arztpraxen, Postfilialen, Kitas und Krankenhäuser, mit Listen zum Weiterarbeiten und den Skripten, mit denen sich alles nachrechnen lässt.
 
-**Stand:** OpenStreetMap 26.11.2026 (Geofabrik, 21:21 UTC), DELFI-Fahrplan 23.11.2026, INKAR 2025, Zensus 2022, Krankenhausverzeichnis 2024.
+**Stand:** OpenStreetMap 26.11.2026 (Geofabrik, 21:21 UTC), DELFI-Fahrplan 23.11.2026, INKAR 2025, Zensus 2022, Krankenhausverzeichnis 2024. Die Liste der verklebten Landnutzungsflächen ist auf dem Stand OpenStreetMap 13.12.2026 (Geofabrik, 21:20 UTC).
 
 Entstanden ist das beim Bau von [WohnData](https://wohn-data.de), einem Wohnlagen-Check, der auf OSM aufbaut. Die ausführliche Erklärung steht im [OSM-Tagebuch](https://www.openstreetmap.org/user/Adrian%20Joswowitz-Niemierski/diary/409731).
 
