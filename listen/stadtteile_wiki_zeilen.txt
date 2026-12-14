@@ -1,0 +1,35 @@
+<!-- Zeilen für die Tabelle auf https://wiki.openstreetmap.org/wiki/DE:Grenze/Satzungen -->
+|-
+| Bad Kreuznach || [https://www.bad-kreuznach.de/buergerservice/politik-und-verwaltung/stadtverwaltung/ortsrecht/0-1-hauptsatzung-07-2024.pdf Hauptsatzung] || 5 Ortsbezirke mit Ortsbeirat in den Grenzen der früheren Gemeinden. Gebiete der früheren Gemeinden, keine Karte. || ~~~~
+|-
+| Bergheim || [https://www.bergheim.de/rathaus/ortsrecht/allgemeine-verwaltung/Strassenverzeichnis-zur-Stadtgebietseinteilung-Anlage-zur-Hauptsatzung-Stand-08-2024.pdf Straßenverzeichnis, Anlage zur Hauptsatzung] || 15 Stadtteile. Straßenverzeichnis als Anlage zur Hauptsatzung ordnet jede Straße einem Stadtteil zu. || ~~~~
+|-
+| Celle || Hauptsatzung § 3 Abs. 2, zitiert in der Wahlunterlage der Stadt 2026 (portal.celle.de, Dokument 166299) || 13 Ortschaften mit Ortsrat (§ 91 NKomVG), 6 fehlen in OSM. Satzungstext nicht gelesen. || ~~~~
+|-
+| Düren || [https://www.dueren.de/assets/userfiles/pdfbereich_verwaltunundpolitik/satzungen_ordnungen/s1/S1-01_Hauptsatzung.pdf Hauptsatzung] || 13 Bezirke mit Bezirksausschuss, ganze Stadt. Karte Anlage I im PDF (Seite 10, gültig ab 01.11.2025). || ~~~~
+|-
+| Frechen || [https://www.stadt-frechen.de/vv/Hauptsatzung.pdf Hauptsatzung] || 9 Stadtteile ohne Organ, ganze Stadt. Karte Anlage 1 und Beschreibung Flurstück für Flurstück Anlage 2, beide im PDF. || ~~~~
+|-
+| Gummersbach || [https://www.gummersbach.de/_Resources/Persistent/6/5/0/f/650f629dcea48064d14b36fc15d3123d24abf449/hauptsatzung.pdf Hauptsatzung] || 74 Stadtteile neben dem Stadtkern, ohne Organ. Karte Anlage 1 ist Bestandteil, veröffentlicht ist nur ein Scan mit der Stadtgrenze. || ~~~~
+|-
+| Hattingen || [https://www.hattingen.de/stadt_hattingen/Downloads/Ortsrecht/Allgemeines,%20Kommunlaverfassung%20und%20Ratsangelegenheiten/110-Hauptsatzung.pdf Hauptsatzung] || 10 Stadtteile neben Mitte und 7 Ortschaften nach § 39 GO NRW mit Ortsvorsteher. Karte nur im Rathaus einsehbar. || ~~~~
+|-
+| Kaiserslautern || [https://www.kaiserslautern.de/mb/themen/stadtverwaltung/ortsrecht/1_1_hauptsatzung_ab_08.11.2025.pdf Hauptsatzung] || 9 Ortsbezirke mit Ortsbeirat am Stadtrand, die Kernstadt hat keine. keine Karte, Grenzen = Stimmbezirke der Kommunalwahl 1999. || ~~~~
+|-
+| Kerpen || [https://www.stadt-kerpen.de/ortsrecht/rat-und-ausschuesse/Hauptsatzung-Fassung-28.Aenderung.pdf Hauptsatzung] || 9 Bezirke und Ortschaften mit Ortsvorsteher, ganze Stadt. Karte ist Bestandteil, steht aber nicht im PDF. || ~~~~
+|-
+| Lingen (Ems) || [https://www.lingen.de/pdf_files/allgemeine-verwaltung/hauptsatzung_2668_6.pdf Hauptsatzung] || 9 Ortschaften mit Ortsrat (Gebiete der früheren Gemeinden) und Ortsteil Brockhausen mit Ortsvorsteher. Gebiete der früheren Gemeinden, keine Karte. || ~~~~
+|-
+| Neubrandenburg || [https://www.neubrandenburg.de/media/custom/2751_290_1.PDF Hauptsatzung] || 11 Stadtgebiete (Ortsteile nach § 42 Abs. 5 KV M-V) mit 34 Stadtgebietsteilen, ganze Stadt. Straßen- und Hausnummernzuordnung und Übersichtskarte liegen nur im Rathaus aus. || ~~~~
+|-
+| Neuwied || [https://www.neuwied.de/fileadmin/4_Dokumente/001_Bekanntmachungen/Amtsblatt_2024/Amtsblatt_19_2024-05-10.pdf Hauptsatzung] || 14 Ortsbezirke mit Ortsbeirat, ganze Stadt. keine Karte, die Grenzen folgen den Stimmbezirken der Kommunalwahl 2024. || ~~~~
+|-
+| Pulheim || [https://www.pulheim.de/rat-und-verwaltung/ortsrecht/Hauptsatzung-der-Stadt-Pulheim-vom-09.10.2026.pdf Hauptsatzung] || 5 Bezirke mit Ortsvorsteher, darin 12 Stadtteile. Karte der Bezirke und Stadtteile im PDF (Seite 13). || ~~~~
+|-
+| Schwerin || [https://www.schwerin.de/politik-verwaltung/ortsrecht/allgemeine-verwaltung/ Hauptsatzung] || 17 Ortsteile mit Ortsbeirat, ganze Stadt. Karte in der Anlage der Hauptsatzung. || ~~~~
+|-
+| Unna || [https://www.unna.de/amtsblatt2925 Hauptsatzung] || 9 Ortschaften mit Ortsvorsteher, ganze Stadt. Karten und Straßenliste sind Bestandteil, aber nicht veröffentlicht. || ~~~~
+|-
+| Viersen || [https://www.viersen.de/system/files/2026-10/2026_09_30-1.1-Hauptsatzung.pdf Hauptsatzung] || 4 Stadtbezirke mit Ortsbürgermeister, ganze Stadt. keine Karte, die Bezirke tragen die Namen der früheren Gemeinden. || ~~~~
+|-
+| Weimar || [https://stadt.weimar.de/de/datei/download/id/65535,48/10_1_hauptsatzung_teil_1_11._.2025.pdf Hauptsatzung] || 14 Ortsteile mit Ortsteilrat und 5 Stadtteile der Kernstadt, ganze Stadt. Karte Anlage 1 ist Bestandteil, steht aber nicht im PDF. || ~~~~

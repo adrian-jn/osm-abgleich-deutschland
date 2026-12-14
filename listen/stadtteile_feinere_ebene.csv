@@ -1,0 +1,319 @@
+stadt,ags,bezirk_level9,relation,level10_anzahl,level10_abdeckung_prozent,level10_namen
+Frankfurt am Main,06412000,Bergen-Enkheim,r4012826,0,0.0,
+Frankfurt am Main,06412000,Bornheim/Ostend,r11042430,2,100.0,Bornheim; Ostend
+Frankfurt am Main,06412000,Harheim,r3339944,0,0.0,
+Frankfurt am Main,06412000,Innenstadt 1,r11042433,5,100.0,Altstadt; Bahnhofsviertel; Gallus; Gutleutviertel; Innenstadt
+Frankfurt am Main,06412000,Innenstadt 2,r11042432,3,100.0,Bockenheim; Westend Nord; Westend Süd
+Frankfurt am Main,06412000,Innenstadt 3,r11042431,2,100.0,Nordend Ost; Nordend West
+Frankfurt am Main,06412000,Kalbach-Riedberg,r3342010,0,0.0,
+Frankfurt am Main,06412000,Mitte-Nord,r11042425,3,100.0,Dornbusch; Eschersheim; Ginnheim
+Frankfurt am Main,06412000,Mitte-West,r11042427,3,100.0,Hausen; Praunheim; Rödelheim
+Frankfurt am Main,06412000,Nieder-Erlenbach,r3299379,0,0.0,
+Frankfurt am Main,06412000,Nieder-Eschbach,r3342011,0,0.0,
+Frankfurt am Main,06412000,Nord-Ost,r11042424,5,100.0,Berkersheim; Bonames; Eckenheim; Frankfurter Berg; Preungesheim
+Frankfurt am Main,06412000,Nord-West,r11042426,2,100.0,Heddernheim; Niederursel
+Frankfurt am Main,06412000,Ost,r11042423,3,100.0,Fechenheim; Riederwald; Seckbach
+Frankfurt am Main,06412000,Süd,r11042429,5,100.0,Flughafen; Niederrad; Oberrad; Sachsenhausen Nord; Sachsenhausen Süd
+Frankfurt am Main,06412000,West,r11042428,8,100.0,Griesheim; Höchst; Nied; Schwanheim; Sindlingen; Sossenheim; Unterliederbach; Zeilsheim
+Leipzig,14713000,Altwest,r1395225,3,38.8,Altlindenau; Burghausen-Rückmarsdorf; Lindenau
+Leipzig,14713000,Mitte,r3351884,7,100.0,Zentrum; Zentrum-Nord; Zentrum-Nordwest; Zentrum-Ost; Zentrum-Süd; Zentrum-Südost; Zentrum-West
+Leipzig,14713000,Nord,r1395306,6,100.0,Eutritzsch; Gohlis-Mitte; Gohlis-Nord; Gohlis-Süd; Seehausen; Wiederitzsch
+Leipzig,14713000,Nordost,r1395309,1,10.9,Schönefeld-Abtnaundorf
+Leipzig,14713000,Nordwest,r1395278,2,23.7,Möckern; Wahren
+Leipzig,14713000,Ost,r1395337,2,4.6,Neustadt-Neuschönefeld; Volkmarsdorf
+Leipzig,14713000,Süd,r1395351,5,100.0,Connewitz; Dölitz-Dösen; Lößnig; Marienbrunn; Südvorstadt
+Leipzig,14713000,Südost,r1395341,0,0.0,
+Leipzig,14713000,Südwest,r1395369,3,15.0,Kleinzschocher; Plagwitz; Schleußig
+Leipzig,14713000,West,r1395406,0,0.0,
+Dortmund,05913000,Aplerbeck,r10086667,0,0.0,
+Dortmund,05913000,Brackel,r10086668,0,0.0,
+Dortmund,05913000,Eving,r10086670,0,0.0,
+Dortmund,05913000,Hombruch,r10086665,2,43.7,Kirchhörde; Salingen
+Dortmund,05913000,Huckarde,r10086544,0,0.0,
+Dortmund,05913000,Hörde,r10086666,1,27.0,Syburg
+Dortmund,05913000,Innenstadt Nord,r10086664,0,0.0,
+Dortmund,05913000,Innenstadt Ost,r10086663,0,0.0,
+Dortmund,05913000,Innenstadt West,r10086662,0,0.0,
+Dortmund,05913000,Lütgendortmund,r10035847,0,0.0,
+Dortmund,05913000,Mengede,r10086543,0,0.0,
+Dortmund,05913000,Scharnhorst,r10086669,0,0.0,
+Duisburg,05112000,Duisburg-Mitte,r1357946,9,100.0,Altstadt; Dellviertel; Duissern; Hochfeld; Kaßlerfeld; Neudorf-Nord; Neudorf-Süd; Neuenkamp; Wanheimerort
+Duisburg,05112000,Duisburg-Süd,r1357947,10,100.0,Bissingheim; Buchholz; Großenbaum; Huckingen; Hüttenheim; Mündelheim; Rahm; Ungelsheim; Wanheim-Angerhausen; Wedau
+Duisburg,05112000,Hamborn,r1357922,0,0.0,
+Duisburg,05112000,Homberg/Ruhrort/Baerl,r1350346,4,100.0,Baerl; Hochheide; Homberg; Ruhrort
+Duisburg,05112000,Meiderich/Beeck,r1357936,4,58.7,Laar; Mittelmeiderich; Obermeiderich; Untermeiderich
+Duisburg,05112000,Rheinhausen,r1350280,0,0.0,
+Duisburg,05112000,Walsum,r1357886,0,0.0,
+Wuppertal,05124000,Barmen,r18728688,1,98.4,Gemarkung Barmen
+Wuppertal,05124000,Cronenberg,r18727680,1,92.8,Gemarkung Cronenberg
+Wuppertal,05124000,Elberfeld,r18728903,0,0.0,
+Wuppertal,05124000,Elberfeld-West,r18728947,1,91.6,Gemarkung Elberfeld
+Wuppertal,05124000,Heckinghausen,r18728521,0,0.0,
+Wuppertal,05124000,Langerfeld-Beyenburg,r18727945,2,92.8,Gemarkung Beyenburg; Gemarkung Langerfeld
+Wuppertal,05124000,Oberbarmen,r18728045,1,67.3,Gemarkung Nächstebreck
+Wuppertal,05124000,Uellendahl-Katernberg,r18728811,1,38.9,Gemarkung Dönberg
+Wuppertal,05124000,Vohwinkel,r18730488,2,97.3,Gemarkung Schöller; Gemarkung Vohwinkel
+Karlsruhe,08212000,Durlach,r63399,0,0.0,
+Karlsruhe,08212000,Grötzingen,r63379,0,0.0,
+Karlsruhe,08212000,Hohenwettersbach,r63385,0,0.0,
+Karlsruhe,08212000,Neureut,r63404,0,0.0,
+Karlsruhe,08212000,Stupferich,r63394,0,0.0,
+Karlsruhe,08212000,Wettersbach,r7973212,2,100.0,Grünwettersbach; Palmbach
+Karlsruhe,08212000,Wolfartsweier,r63380,0,0.0,
+Braunschweig,03101000,Braunschweig-Süd,r2429548,0,0.0,
+Braunschweig,03101000,Hondelage-Volkmarode,r7723,3,82.0,Dibbesdorf; Hondelage; Schapen
+Braunschweig,03101000,Klein Gleidingen,r20081626,0,0.0,
+Braunschweig,03101000,Lehndorf-Watenbüttel,r3407571,0,0.0,
+Braunschweig,03101000,Mitte,r2419928,0,0.0,
+Braunschweig,03101000,Nordstadt-Schunteraue,r2420045,0,0.0,
+Braunschweig,03101000,Nördliche Schunter-/Okeraue,r3407584,0,0.0,
+Braunschweig,03101000,Südstadt-Rautheim-Mascherode,r2429741,0,0.0,
+Braunschweig,03101000,Südwest,r2375725,0,0.0,
+Braunschweig,03101000,Wabe-Schunter-Beberbach,r3407262,3,35.8,Bienrode; Querumer Forst; Waggum
+Braunschweig,03101000,Westliches Ringgebiet,r2341897,0,0.0,
+Braunschweig,03101000,Weststadt,r2414966,0,0.0,
+Braunschweig,03101000,Östliches Ringgebiet,r2419753,0,0.0,
+Chemnitz,14511000,Borna-Heinersdorf,r414906,0,0.0,
+Chemnitz,14511000,Einsiedel,r414891,0,0.0,
+Chemnitz,14511000,Euba,r414903,0,0.0,
+Chemnitz,14511000,Glösa-Draisdorf,r414907,1,31.8,Draisdorf
+Chemnitz,14511000,Grüna,r414877,0,0.0,
+Chemnitz,14511000,Klaffenbach,r414890,0,0.0,
+Chemnitz,14511000,Kleinolbersdorf-Altenhain,r414897,0,0.0,
+Chemnitz,14511000,Mittelbach,r414872,0,0.0,
+Chemnitz,14511000,Röhrsdorf,r414875,0,0.0,
+Chemnitz,14511000,Wittgensdorf,r414876,0,0.0,
+Krefeld,05114000,Krefeld-Fischeln,r18735289,1,99.1,Fischeln
+Krefeld,05114000,Krefeld-Hüls,r18733365,1,71.3,Hüls
+Krefeld,05114000,Krefeld-Mitte,r18735122,1,100.0,Krefeld-Mitte
+Krefeld,05114000,Krefeld-Nord,r18734965,0,0.0,
+Krefeld,05114000,Krefeld-Oppum-Linn,r18734938,2,91.1,Linn; Oppum
+Krefeld,05114000,Krefeld-Ost,r18734811,3,96.4,Bockum; Traar; Verberg
+Krefeld,05114000,Krefeld-Süd,r18735269,0,0.0,
+Krefeld,05114000,Krefeld-Uerdingen,r18734519,2,84.3,Gellep-Stratum; Uerdingen
+Krefeld,05114000,Krefeld-West,r18734434,1,73.4,Benrad
+Lübeck,01003000,Buntekuh,r367837,0,0.0,
+Lübeck,01003000,Innenstadt,r367855,0,0.0,
+Lübeck,01003000,Kücknitz,r367873,4,100.0,Alt-Kücknitz / Dummersdorf / Roter Hahn; Dänischburg / Siems / Rangenberg / Wallberg; Herrenwyk; Pöppendorf
+Lübeck,01003000,Moisling,r367870,3,100.0,Alt-Moisling / Genin; Niendorf / Moorgarten; Reecke
+Lübeck,01003000,Sankt Gertrud,r367872,4,100.0,Burgtor / Stadtpark; Eichholz; Karlshof / Israelsdorf / Gothmund; Marli / Brandenbaum
+Lübeck,01003000,Sankt Jürgen,r367868,11,100.0,Beidendorf; Blankensee; Hüxtertor / Mühlentor / Gärtnergasse; Kronsforde; Krummesse; Niederbüssau; Oberbüssau; Schiereichenkoppel; Strecknitz; Vorrade; Wulfsdorf
+Lübeck,01003000,Sankt Lorenz Nord,r367871,4,100.0,Dornbreite; Falkenfeld / Vorwerk; Groß Steinrade / Schönböcken; Holstentor-Nord
+Lübeck,01003000,Sankt Lorenz Süd,r367854,0,0.0,
+Lübeck,01003000,Schlutup,r367835,0,0.0,
+Lübeck,01003000,Travemünde,r367874,5,48.9,Alt-Travemünde / Rönnau; Brodten; Ivendorf; Priwall; Teutendorf
+Oberhausen,05119000,Alt-Oberhausen,r9263708,2,41.6,Alstaden; Lirich
+Oberhausen,05119000,Osterfeld,r9263978,0,0.0,
+Oberhausen,05119000,Sterkrade,r9263977,2,31.8,Schmachtendorf; Walsumermark
+Hagen,05914000,Eilpe/Dahl,r7247652,0,0.0,
+Hagen,05914000,Hagen-Mitte,r7247653,5,96.9,Altenhagen; Emst; Hochschulviertel; Mittelstadt; Wehringhausen
+Hagen,05914000,Hagen-Nord,r7241704,2,98.2,Boele; Vorhalle (Hagen)
+Hagen,05914000,Hohenlimburg,r7242148,0,0.0,
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Friesenheim,r68668,0,0.0,
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Gartenstadt,r68545,0,0.0,
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Maudach,r68351,0,0.0,
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Mundenheim,r68546,0,0.0,
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Nördliche Innenstadt,r455147,2,100.0,Nord-Hemshof; West
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Oggersheim,r68338,0,0.0,
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Oppau,r455151,3,100.0,Edigheim; Oppau; Pfingstweide
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Rheingönheim,r68547,0,0.0,
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Ruchheim,r68187,0,0.0,
+Ludwigshafen am Rhein,07314000,Ludwigshafen-Südliche-Innenstadt,r455152,2,100.0,Mitte; Süd
+Solingen,05122000,Gräfrath,r6880085,0,0.0,
+Solingen,05122000,Höhscheid/Burg,r9258569,1,26.9,Burg an der Wupper
+Solingen,05122000,Ohligs/Aufderhöhe/Merscheid,r9258506,0,0.0,
+Solingen,05122000,Solingen-Mitte,r9258490,0,0.0,
+Solingen,05122000,Wald,r6880084,0,0.0,
+Darmstadt,06411000,Arheilgen,r6606314,0,0.0,
+Darmstadt,06411000,Bessungen,r6604941,0,0.0,
+Darmstadt,06411000,Darmstadt-Mitte,r6604794,0,0.0,
+Darmstadt,06411000,Darmstadt-Nord,r6604800,4,47.6,Johannesviertel; Martinsviertel-Ost; Martinsviertel-West; Waldkolonie
+Darmstadt,06411000,Darmstadt-Ost,r6604829,0,0.0,
+Darmstadt,06411000,Darmstadt-West,r6605243,0,0.0,
+Darmstadt,06411000,Eberstadt,r6606373,0,0.0,
+Darmstadt,06411000,Kranichstein,r6606375,0,0.0,
+Darmstadt,06411000,Wixhausen,r6606374,0,0.0,
+Ulm,08421000,Eggingen,r16691170,0,0.0,
+Ulm,08421000,Einsingen,r16691167,0,0.0,
+Ulm,08421000,Ermingen,r16691171,0,0.0,
+Ulm,08421000,Gögglingen-Donaustetten,r16691169,2,100.0,Donaustetten; Gögglingen
+Ulm,08421000,Jungingen,r16691172,0,0.0,
+Ulm,08421000,Lehr,r16691173,0,0.0,
+Ulm,08421000,Mähringen,r16691174,0,0.0,
+Ulm,08421000,Unterweiler,r16691168,0,0.0,
+Wolfsburg,03103000,Almke-Neindorf,r20064597,2,100.0,Almke; Neindorf
+Wolfsburg,03103000,Barnstorf-Nordsteimke,r20064594,2,100.0,Barnstorf; Nordsteimke
+Wolfsburg,03103000,Brackstedt-Velstove-Warmenau,r20064816,3,100.0,Brackstedt; Velstove; Warmenau
+Wolfsburg,03103000,Ehmen-Mörse,r20064980,2,100.0,Ehmen; Mörse
+Wolfsburg,03103000,Fallersleben-Sülfeld,r20065013,2,100.0,Fallersleben; Sülfeld
+Wolfsburg,03103000,Hattorf-Heiligendorf,r20065018,2,100.0,Hattorf; Heiligendorf
+Wolfsburg,03103000,Hehlingen,r19799064,0,0.0,
+Wolfsburg,03103000,Kästorf-Sandkamp,r20064844,2,100.0,Kästorf; Sandkamp
+Wolfsburg,03103000,Neuhaus-Reislingen,r20064820,2,100.0,Neuhaus; Reislingen
+Wolfsburg,03103000,Vorsfelde,r19800466,0,0.0,
+Wolfsburg,03103000,Wendschott,r19800125,0,0.0,
+Göttingen,03159016,Elliehausen / Esebeck,r195324,2,100.0,Elliehausen; Esebeck
+Göttingen,03159016,Geismar,r195321,0,0.0,
+Göttingen,03159016,Grone,r195326,0,0.0,
+Göttingen,03159016,Groß Ellershausen / Hetjershausen / Knutbühren,r195325,3,100.0,Groß Ellershausen; Hetjershausen; Knutbühren
+Göttingen,03159016,Herberhausen,r3730691,2,100.0,Göttinger Wald; Herberhausen
+Göttingen,03159016,Holtensen,r190938,0,0.0,
+Göttingen,03159016,Nikolausberg,r193516,0,0.0,
+Göttingen,03159016,Roringen,r193519,0,0.0,
+Göttingen,03159016,Weende / Deppoldshausen,r192899,2,100.0,Deppoldshausen; Weende
+Koblenz,07111000,Arenberg-Immendorf,r55092,2,100.0,Arenberg; Immendorf
+Koblenz,07111000,Arzheim,r55102,0,0.0,
+Koblenz,07111000,Bubenheim,r55104,0,0.0,
+Koblenz,07111000,Güls,r1111003,0,0.0,
+Koblenz,07111000,Kesselheim,r55103,0,0.0,
+Koblenz,07111000,Lay,r55116,0,0.0,
+Koblenz,07111000,Rübenach,r1111002,0,0.0,
+Koblenz,07111000,Stolzenfels,r55117,0,0.0,
+Jena,16053000,Ammerbach,r3556548,0,0.0,
+Jena,16053000,Burgau,r3424024,0,0.0,
+Jena,16053000,Closewitz,r3556549,0,0.0,
+Jena,16053000,Cospeda,r3556550,0,0.0,
+Jena,16053000,Drackendorf,r3328669,0,0.0,
+Jena,16053000,Göschwitz,r3424145,0,0.0,
+Jena,16053000,Ilmnitz,r3328670,0,0.0,
+Jena,16053000,Isserstedt,r3556551,0,0.0,
+Jena,16053000,Jena-Nord,r3556552,0,0.0,
+Jena,16053000,Jena-Süd,r3556553,0,0.0,
+Jena,16053000,Jena-West,r3413852,0,0.0,
+Jena,16053000,Jena-Zentrum,r3413853,0,0.0,
+Jena,16053000,Jenaprießnitz / Wogau,r3374040,0,0.0,
+Jena,16053000,Kernberge,r162812,0,0.0,
+Jena,16053000,Krippendorf,r3556554,0,0.0,
+Jena,16053000,Kunitz / Laasan,r3374041,0,0.0,
+Jena,16053000,Leutra,r3424146,0,0.0,
+Jena,16053000,Lichtenhain,r3556555,0,0.0,
+Jena,16053000,Lobeda-Altstadt,r3328672,0,0.0,
+Jena,16053000,Löbstedt,r3556556,0,0.0,
+Jena,16053000,Lützeroda,r3556557,0,0.0,
+Jena,16053000,Maua,r3424147,0,0.0,
+Jena,16053000,Münchenroda / Remderoda,r3556558,0,0.0,
+Jena,16053000,Neulobeda,r3328673,0,0.0,
+Jena,16053000,Vierzehnheiligen,r3556559,0,0.0,
+Jena,16053000,Wenigenjena,r162811,1,71.9,"Wenigenjena, Schlegelsberg"
+Jena,16053000,Winzerla,r3424148,0,0.0,
+Jena,16053000,Wöllnitz,r3371320,0,0.0,
+Jena,16053000,Ziegenhain,r3371321,0,0.0,
+Jena,16053000,Zwätzen,r3556560,0,0.0,
+Trier,07211000,Biewer,r172613,0,0.0,
+Trier,07211000,Ehrang-Quint,r172610,2,100.0,Ehrang; Quint
+Trier,07211000,Euren,r172615,2,100.0,Euren; Herresthal
+Trier,07211000,Feyen-Weismark,r172625,2,100.0,Feyen; Weismark
+Trier,07211000,Filsch,r172624,0,0.0,
+Trier,07211000,Heiligkreuz,r172618,2,100.0,Alt-Heiligkreuz; Neu-Heiligkreuz
+Trier,07211000,Irsch,r172611,0,0.0,
+Trier,07211000,Kernscheid,r172626,0,0.0,
+Trier,07211000,Kürenz,r172621,2,100.0,Alt-Kürenz; Neu-Kürenz
+Trier,07211000,Mariahof,r172612,0,0.0,
+Trier,07211000,Mitte-Gartenfeld,r172616,2,100.0,Altstadt; Gartenfeld
+Trier,07211000,Nord,r172614,2,100.0,Maximin; Nells-Ländchen
+Trier,07211000,Olewig,r172608,0,0.0,
+Trier,07211000,Pfalzel,r172617,0,0.0,
+Trier,07211000,Süd,r172620,2,100.0,Barbara; Matthias
+Trier,07211000,Tarforst,r172619,0,0.0,
+Trier,07211000,West-Pallien,r172622,2,100.0,Pallien; West
+Trier,07211000,Zewen,r172609,0,0.0,
+Flensburg,01001000,Altstadt,r15630273,3,100.0,Nordertor; St. Marien; St. Nikolai
+Flensburg,01001000,Engelsby,r15626871,2,100.0,Engelsby-Süd; Vogelsang
+Flensburg,01001000,Friesischer Berg,r15630508,3,100.0,Exe; Friedhofshügel; Museumsberg
+Flensburg,01001000,Fruerlund,r15626870,3,100.0,Blasberg; Bohlberg; Fruerlundhof
+Flensburg,01001000,Jürgensby,r15626872,4,100.0,Jürgensgaard; Sender Flensburg-Jürgensby; St. Johannis; St. Jürgen
+Flensburg,01001000,Mürwik,r15626869,5,100.0,Friedheim; Osbek; Solitüde; Stützpunkt Flensburg-Mürwik; Wasserloos
+Flensburg,01001000,Neustadt,r15634215,2,100.0,Duburg; Neustadt-Nord
+Flensburg,01001000,Nordstadt,r15634216,3,100.0,Galwik; Klues; Kreuz
+Flensburg,01001000,Sandberg,r15627109,3,100.0,Achter de Möhl; Adelbylund; Sünderup-West
+Flensburg,01001000,Südstadt,r15627111,3,100.0,Martinsberg; Peelwatt; Rude
+Flensburg,01001000,Tarup,r15627110,0,0.0,
+Flensburg,01001000,Weiche,r15630509,2,100.0,Schäferhaus; Sophienhof
+Flensburg,01001000,Westliche Höhe,r15634214,4,100.0,Friedhof; Marienhölzung; St. Gertrud; Stadtpark
+Hanau,06435014,Großauheim,r3282222,0,0.0,
+Hanau,06435014,Innenstadt,r3337425,0,0.0,
+Hanau,06435014,Kesselstadt,r3337427,0,0.0,
+Hanau,06435014,Klein-Auheim,r3281185,0,0.0,
+Hanau,06435014,Lamboy,r3336048,0,0.0,
+Hanau,06435014,Mittelbuchen,r3283516,0,0.0,
+Hanau,06435014,Nordwest,r3337426,0,0.0,
+Hanau,06435014,Steinheim,r3281156,2,100.0,Groß-Steinheim; Klein-Steinheim
+Hanau,06435014,Südost,r3336035,0,0.0,
+Hanau,06435014,Wolfgang,r3282223,0,0.0,
+Zwickau,14524330,Cainsdorf,r8131788,0,0.0,
+Zwickau,14524330,Mosel,r9309129,0,0.0,
+Zwickau,14524330,Oberrothenbach,r8126921,0,0.0,
+Zwickau,14524330,Rottmannsdorf,r4232923,0,0.0,
+Zwickau,14524330,Schlunzig,r9309130,0,0.0,
+Zwickau,14524330,Zwickau-Mitte,r397078,5,100.0,Innenstadt; Mitte-Nord; Mitte-Süd; Mitte-West; Nordvorstadt
+Zwickau,14524330,Zwickau-Nord,r397080,6,54.6,Crossen; Hartmannsdorf; Niederhohndorf; Pölbitz; Schneppendorf; Weißenborn
+Zwickau,14524330,Zwickau-Ost,r397079,8,100.0,Auerbach; Eckersbach E 1 – E 4; Eckersbach E 5-I; Eckersbach E 5-II; Eckersbach Siedlung; Gebiet Talstraße/Trillerberg; Gebiet Äußere Dresdner Straße / Pöhlauer Straße; Pöhlau
+Zwickau,14524330,Zwickau-Süd,r397081,7,72.2,Bockwa; Hüttelsgrün; Neuplanitz; Niederplanitz; Oberhohndorf; Oberplanitz; Schedewitz/Geinitzsiedlung
+Zwickau,14524330,Zwickau-West,r397077,4,100.0,Brand; Gebiet Reichenbacher Straße (Freiheitssiedlung); Marienthal Ost; Marienthal West
+Konstanz,08335043,Dettingen-Wallhausen,r2890858,2,100.0,Dettingen; Wallhausen
+Konstanz,08335043,Dingelsdorf,r2890641,0,0.0,
+Konstanz,08335043,Litzelstetten,r2890729,0,0.0,
+Velbert,05158032,Langenberg,r3657769,0,0.0,
+Velbert,05158032,Neviges,r3657771,1,14.8,Tönisheide
+Velbert,05158032,Velbert-Mitte,r3657772,0,0.0,
+Gladbeck,05562014,Brauck,r16901307,2,100.0,Brauck; Rosenhügel
+Gladbeck,05562014,Butendorf,r3789055,0,0.0,
+Gladbeck,05562014,Ellinghorst,r3789056,0,0.0,
+Gladbeck,05562014,Mitte,r16901318,2,100.0,Mitte I (West); Mitte II (Ost)
+Gladbeck,05562014,Rentfort,r16901342,3,100.0,Alt-Rentfort; Rentfort-Nord; Schultendorf
+Gladbeck,05562014,Zweckel,r3789042,0,0.0,
+Plauen,14523320,Großfriesen,r20822339,0,0.0,
+Plauen,14523320,Jößnitz,r20822252,3,100.0,Jößnitz; Röttis; Steinsdorf
+Plauen,14523320,Kauschwitz,r20822249,2,100.0,Kauschwitz; Zwoschwitz
+Plauen,14523320,Neundorf,r20822309,0,0.0,
+Plauen,14523320,Oberlosa,r20822338,0,0.0,
+Plauen,14523320,Straßberg,r20822308,0,0.0,
+Hameln,03252006,Afferde,r11679875,0,0.0,
+Hameln,03252006,Halvestorf,r11680295,0,0.0,
+Hameln,03252006,Hastenbeck,r11679903,0,0.0,
+Hameln,03252006,Haverbeck,r11680325,0,0.0,
+Hameln,03252006,Hilligsfeld,r11679151,2,100.0,Groß Hilligsfeld; Klein Hilligsfeld
+Hameln,03252006,Kernstadt,r11678954,8,100.0,Altstadt; Mitte/Altstadt; Nordstadt; Ost/Basberg; Südstadt; Wangelist; Wehl; West/Klütviertel
+Hameln,03252006,Klein Berkel,r11679974,0,0.0,
+Hameln,03252006,Rohrsen,r11679439,0,0.0,
+Hameln,03252006,Sünteltal,r11679247,3,100.0,Holtensen; Unsen; Welliehausen
+Hameln,03252006,Tündern,r11679930,0,0.0,
+Hameln,03252006,Wehrbergen,r11680355,0,0.0,
+Meerbusch,05162022,Büderich,r9950243,0,0.0,
+Meerbusch,05162022,Ilverich,r9950245,0,0.0,
+Meerbusch,05162022,Langst-Kierst,r9950248,2,100.0,Kierst; Langst
+Meerbusch,05162022,Lank-Latum,r9950252,2,100.0,Lank; Latum
+Meerbusch,05162022,Nierst,r9950249,0,0.0,
+Meerbusch,05162022,Ossum-Bösinghoven,r9950255,2,100.0,Bösinghoven; Ossum
+Meerbusch,05162022,Osterath,r9950256,0,0.0,
+Meerbusch,05162022,Strümp,r9950244,0,0.0,
+Frankfurt (Oder),12053000,Beresinchen,r18878033,5,100.0,"Altberesinchen, Beresinchen, Frankfurt (Oder); Güldendorf; Lossow; Neuberesinchen Nord, Beresinchen, Frankfurt (Oder); Neuberesinchen Süd, Beresinchen, Frankfurt (Oder)"
+Frankfurt (Oder),12053000,Frankfurt (Oder) Nord,r18859689,5,100.0,"Booßen; Hansa Nord; Kliestow; Klingetal; Lebuser Vorstadt, Nord, Frankfurt (Oder)"
+Frankfurt (Oder),12053000,"Gubener Vorstadt, Innenstadt, Frankfurt (Oder)",r18869347,0,0.0,
+Frankfurt (Oder),12053000,Hohenwalde,r179981,0,0.0,
+Frankfurt (Oder),12053000,"Innenstadt, Frankfurt (Oder)",r18915372,0,0.0,
+Frankfurt (Oder),12053000,Markendorf,r1888650,0,0.0,
+Frankfurt (Oder),12053000,Markendorf-Siedlung,r3579110,0,0.0,
+Frankfurt (Oder),12053000,"Stadtmitte, Innenstadt, Frankfurt (Oder)",r18860395,0,0.0,
+Frankfurt (Oder),12053000,"Süd, Frankfurt (Oder)",r18917797,3,20.5,"Kosmonautenviertel, Süd, Frankfurt (Oder); Nuhnen, Süd, Frankfurt (Oder); Winzerviertel, Süd, Frankfurt (Oder)"
+Baden-Baden,08211000,Ebersteinburg,r3509865,0,0.0,
+Baden-Baden,08211000,Haueneberstein,r14254321,0,0.0,
+Baden-Baden,08211000,Rebland,r16118181,3,100.0,Neuweier; Steinbach; Varnhalt
+Baden-Baden,08211000,Sandweier,r15013244,0,0.0,
+Langenhagen,03241010,Engelbostel,r1136604,0,0.0,
+Langenhagen,03241010,Godshorn,r1133144,0,0.0,
+Langenhagen,03241010,Kaltenweide,r1136605,0,0.0,
+Langenhagen,03241010,Krähenwinkel,r1136603,0,0.0,
+Langenhagen,03241010,Langenhagen (Kernstadt),r1136606,1,2.7,Wiesenau
+Langenhagen,03241010,Schulenburg,r1136602,0,0.0,
+Wolfenbüttel,03158037,Adersheim,r1729688,0,0.0,
+Wolfenbüttel,03158037,Ahlum,r1729689,0,0.0,
+Wolfenbüttel,03158037,Atzum,r1729690,0,0.0,
+Wolfenbüttel,03158037,Fümmelse,r1729691,0,0.0,
+Wolfenbüttel,03158037,Groß Stöckheim,r1729692,0,0.0,
+Wolfenbüttel,03158037,Halchter,r1729693,0,0.0,
+Wolfenbüttel,03158037,Leinde,r1729694,0,0.0,
+Wolfenbüttel,03158037,Linden,r1729475,0,0.0,
+Wolfenbüttel,03158037,Salzdahlum,r1729695,0,0.0,
+Wolfenbüttel,03158037,Wendessen,r1729696,0,0.0,
+Wolfenbüttel,03158037,Wolfenbüttel,r20046565,7,100.0,Auguststadt; Heinrichstadt; Juliusstadt; Kurzes Holz; Rote Schanze; Schwedenschanze; Weiße Schanze

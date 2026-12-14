@@ -1,0 +1,13 @@
+{
+ "staedte": 190,
+ "vollstaendig": 140,
+ "nicht_vollstaendig": 50,
+ "nach_status": {
+  "luecke": 17,
+  "passt": 9,
+  "keine_gliederung": 17,
+  "unklar": 4,
+  "nicht_geprueft": 3,
+  "": 0
+ }
+}
